@@ -256,7 +256,7 @@ This project demonstrates:
 
 Saurabh Dwivedi
 
-Computer Science & Data Science Student
+BTech Computer Science & Data Science Graduate
 
 Interested in:
 - Machine Learning
